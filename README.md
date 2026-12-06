@@ -36,13 +36,19 @@ Test Automation Engineer con sólida experiencia en **pruebas de APIs** y **fluj
 ## 🛠️ Stack técnico
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,python,git,github,docker,mysql,postman,jenkins,gradle,aws,linux,vscode" alt="Tecnologías" />
+  <img src="https://skillicons.dev/icons?i=java,python,js,c,git,github,docker,mysql,postman,jenkins,gradle,maven,aws,selenium,vscode" alt="Tecnologías" />
 </p>
 
-- **Lenguajes:** Java 11+, Python, JavaScript
-- **Testing:** Karate, REST Assured, Gatling, Cucumber/Gherkin, JUnit 5, TestNG, Selenium, Playwright
-- **Herramientas:** Maven, Gradle, Jenkins, Docker, Postman, JIRA/XRAY, Git
-- **Bases de datos:** MySQL, DynamoDB
+- **Lenguajes:** Java 11+, Python, JavaScript, C
+- **Testing de API y E2E:** Karate, REST Assured, Gatling, Cucumber/Gherkin, JUnit 5, TestNG, Postman, MagnifAI
+- **Testing de UI y móvil:** Selenium, Playwright, Cypress, Appium, Behave
+- **Gestión de pruebas:** JIRA/XRAY, diseño de estrategias de prueba
+- **Serialización y datos:** Jackson, Lombok, CSV para generación de datos de prueba
+- **Build y paquetes:** Maven, Gradle, npm, Artifactory
+- **CI/CD y monitoreo:** Jenkins, Spinnaker, Datadog, Docker
+- **Cloud y bases de datos:** AWS, DynamoDB, MySQL
+- **Herramientas de desarrollo:** Git, GitHub, VS Code, IntelliJ
+- **Conceptos:** Scrum, SOLID, OOP, Clean Code, Design Patterns, Debugging
 - **IA:** Claude Code, GitHub Copilot, Amazon Q
 
 ## 🎓 Formación e idiomas
